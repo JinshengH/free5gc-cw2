@@ -79,6 +79,7 @@ FREE5GC-CW2/
 ├── GenAI_troubleshooting.md    # Notes on GenAI-supported troubleshooting
 ├── LICENSE
 └── README.md
+```
 
 ## Author
 
