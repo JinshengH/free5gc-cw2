@@ -1,0 +1,9 @@
+azureuser@microk8s-env:~$ wrk -t2 -c50 -d60s http://127.0.0.1:8000/
+Running 1m test @ http://127.0.0.1:8000/
+  2 threads and 50 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    17.46ms   11.23ms 163.40ms   87.46%
+    Req/Sec     1.54k   410.68     2.27k    74.35%
+  183864 requests in 1.00m, 22.97MB read
+Requests/sec:   3061.26
+Transfer/sec:    391.63KB

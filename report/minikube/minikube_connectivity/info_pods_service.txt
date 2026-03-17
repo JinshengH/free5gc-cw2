@@ -1,0 +1,10 @@
+azureuser@minikube-env:~$ minikube kubectl -- get pods -n free5gc
+NAME                                            READY   STATUS    RESTARTS   AGE
+free5gc-helm-free5gc-amf-amf-6954cb6bdb-wrpm5   1/1     Running   0          5h47m
+free5gc-helm-free5gc-nrf-nrf-794bd7d8f7-9f5kz   1/1     Running   0          5h47m
+mongodb-0                                       1/1     Running   0          5h47m
+azureuser@minikube-env:~$ minikube kubectl -- get svc -n free5gc
+NAME                               TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)     AGE
+free5gc-helm-free5gc-amf-service   ClusterIP   10.105.133.86    <none>        80/TCP      5h47m
+mongodb                            ClusterIP   10.99.17.0       <none>        27017/TCP   5h47m
+nrf-nnrf                           ClusterIP   10.103.134.211   <none>        8000/TCP    5h47m

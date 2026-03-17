@@ -1,0 +1,32 @@
+azureuser@minikube-env:~$ minikube kubectl -- top pods -n free5gc
+NAME                                            CPU(cores)   MEMORY(bytes)   
+free5gc-helm-free5gc-amf-amf-6954cb6bdb-wrpm5   1m           16Mi            
+free5gc-helm-free5gc-nrf-nrf-794bd7d8f7-9f5kz   111m         27Mi            
+mongodb-0                                       67m          244Mi           
+azureuser@minikube-env:~$ minikube kubectl -- top nodes
+NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+minikube   851m         42%      1477Mi          18%         
+azureuser@minikube-env:~$ minikube kubectl -- top pods -n free5gc
+NAME                                            CPU(cores)   MEMORY(bytes)   
+free5gc-helm-free5gc-amf-amf-6954cb6bdb-wrpm5   1m           16Mi            
+free5gc-helm-free5gc-nrf-nrf-794bd7d8f7-9f5kz   111m         27Mi            
+mongodb-0                                       67m          244Mi           
+azureuser@minikube-env:~$ minikube kubectl -- top nodes
+NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+minikube   851m         42%      1477Mi          18%         
+azureuser@minikube-env:~$ minikube kubectl -- top pods -n free5gc
+NAME                                            CPU(cores)   MEMORY(bytes)   
+free5gc-helm-free5gc-amf-amf-6954cb6bdb-wrpm5   1m           16Mi            
+free5gc-helm-free5gc-nrf-nrf-794bd7d8f7-9f5kz   89m          27Mi            
+mongodb-0                                       72m          244Mi           
+azureuser@minikube-env:~$ minikube kubectl -- top nodes
+NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+minikube   889m         44%      1305Mi          16%         
+azureuser@minikube-env:~$ minikube kubectl -- top pods -n free5gc
+NAME                                            CPU(cores)   MEMORY(bytes)   
+free5gc-helm-free5gc-amf-amf-6954cb6bdb-wrpm5   1m           16Mi            
+free5gc-helm-free5gc-nrf-nrf-794bd7d8f7-9f5kz   1m           26Mi            
+mongodb-0                                       56m          244Mi           
+azureuser@minikube-env:~$ minikube kubectl -- top nodes
+NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+minikube   189m         9%       1304Mi          16%   

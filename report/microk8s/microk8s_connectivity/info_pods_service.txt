@@ -1,0 +1,10 @@
+azureuser@microk8s-env:~/free5gc-cw2/charts$ microk8s kubectl get pods -n free5gc
+NAME                                       READY   STATUS     RESTARTS   AGE
+free5gc-free5gc-amf-amf-5b4d6944b6-c52tj   0/1     Init:0/1   0          29s
+free5gc-free5gc-nrf-nrf-65d55bb979-n5kqt   0/1     Init:0/1   0          29s
+mongodb-0                                  0/1     Running    0          29s
+azureuser@microk8s-env:~/free5gc-cw2/charts$ microk8s kubectl get svc -n free5gc
+NAME                          TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)     AGE
+free5gc-free5gc-amf-service   ClusterIP   10.152.183.192   <none>        80/TCP      73s
+mongodb                       ClusterIP   10.152.183.141   <none>        27017/TCP   73s
+nrf-nnrf                      ClusterIP   10.152.183.206   <none>        8000/TCP    73s

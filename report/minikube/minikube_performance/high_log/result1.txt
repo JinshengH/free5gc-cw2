@@ -1,0 +1,9 @@
+azureuser@minikube-env:~$ wrk -t4 -c100 -d60s http://127.0.0.1:8000/
+Running 1m test @ http://127.0.0.1:8000/
+  4 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    57.16ms   38.20ms 639.46ms   85.12%
+    Req/Sec   462.59    141.73     0.88k    66.23%
+  110205 requests in 1.00m, 13.77MB read
+Requests/sec:   1835.35
+Transfer/sec:    234.80KB

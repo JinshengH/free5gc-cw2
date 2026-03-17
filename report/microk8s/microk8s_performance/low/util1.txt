@@ -1,0 +1,24 @@
+azureuser@microk8s-env:~$ microk8s kubectl top pods -n free5gc
+NAME                                       CPU(cores)   MEMORY(bytes)   
+free5gc-free5gc-amf-amf-5b4d6944b6-c52tj   0m           10Mi            
+free5gc-free5gc-nrf-nrf-65d55bb979-n5kqt   273m         13Mi            
+mongodb-0                                  104m         122Mi           
+azureuser@microk8s-env:~$ microk8s kubectl top nodes
+NAME           CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+microk8s-env   1782m        89%      1954Mi          25%         
+azureuser@microk8s-env:~$ microk8s kubectl top pods -n free5gc
+NAME                                       CPU(cores)   MEMORY(bytes)   
+free5gc-free5gc-amf-amf-5b4d6944b6-c52tj   1m           10Mi            
+free5gc-free5gc-nrf-nrf-65d55bb979-n5kqt   286m         13Mi            
+mongodb-0                                  67m          122Mi           
+azureuser@microk8s-env:~$ microk8s kubectl top nodes
+NAME           CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+microk8s-env   1759m        87%      1964Mi          25%         
+azureuser@microk8s-env:~$ microk8s kubectl top pods -n free5gc
+NAME                                       CPU(cores)   MEMORY(bytes)   
+free5gc-free5gc-amf-amf-5b4d6944b6-c52tj   0m           10Mi            
+free5gc-free5gc-nrf-nrf-65d55bb979-n5kqt   1m           13Mi            
+mongodb-0                                  61m          122Mi           
+azureuser@microk8s-env:~$ microk8s kubectl top nodes
+NAME           CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+microk8s-env   154m         7%       1964Mi          25%  
